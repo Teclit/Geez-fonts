@@ -10,6 +10,7 @@ Free Geez Fonts helps individuals, schools, businesses, and community organizati
 - **Use cases:** Word, LibreOffice, Google Docs, PDFs, posters, signs, websites, apps, and design tools.
 - **Preview app:** `index.html` loads the app from `assets/`.
 - **Non-technical guide:** see `docs/Non-Technical-Guide-Word-GoogleDocs.md`.
+- **GeezFonts extension guide:** `extension/index.html` (served at `/extension/`) explains the GeezFonts browser extension, which shows your Geez fonts in Google Docs, Sheets and Slides. Its PDF is `extension/GeezFonts-User-Guide.pdf`; rebuild it with `scripts/build-extension-guide-pdf.mjs`.
 
 ## Project Structure
 
@@ -37,9 +38,15 @@ Free Geez Fonts helps individuals, schools, businesses, and community organizati
 |-- docs/
 |   |-- Eritrean-city.md
 |   `-- Non-Technical-Guide-Word-GoogleDocs.md
+|-- extension/
+|   |-- index.html            (GeezFonts extension user guide)
+|   |-- guide.css, guide.js, print.css
+|   |-- GeezFonts-User-Guide.pdf
+|   `-- images/
 |-- fonts/
 |   `-- <City>/*.ttf
 |-- scripts/
+|   |-- build-extension-guide-pdf.mjs
 |   |-- cities_enum.py
 |   `-- scan_fonts.py
 |-- lib/
